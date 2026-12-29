@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATELIER IMPASTO — 4K Painted Wallpapers & Custom Quote Studio</title>
+  <meta name="description" content="Tactile palette-knife impasto 4K wallpapers for Laptop (3840×2160) and Phone (2160×3840), plus an interactive 4K Impasto Quote Maker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Kalam:wght@700&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rock+Salt&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        <div>
+          <span class="brand-title">ATELIER IMPASTO</span>
+          <span class="brand-sub">4K PALETTE-KNIFE WALLPAPER VAULT</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#stage-section" class="nav-link">Device Stage</a>
+        <a href="#collection-section" class="nav-link">4K Vault <span class="badge-pill">14</span></a>
+        <a href="#studio-section" class="nav-link nav-cta">Custom 4K Quote Maker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Live Interactive Hardware Preview Stage -->
+    <section class="hero" id="stage-section">
+      <div class="container">
+        <div class="hero-header">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            TRUE 4K UHD · 3840×2160 &amp; 2160×3840 · ZERO-GRID SUPER-RESOLUTION
+          </div>
+          <h1>Sculpted oil &amp; plaster wallpapers made to feel physical on glass.</h1>
+          <p class="hero-lead">
+            Every canvas is rendered with raking top-left studio light, balanced centered typography, and full 4:4:4 chroma depth. Preview any piece live on MacBook Pro or iPhone Lock Screen, inspect 1:1 4K brushstrokes with the macro loupe, or paint your own custom quote in 4K.
+          </p>
+          <div class="hero-actions">
+            <a href="#collection-section" class="btn btn-primary">Browse 4K Collection</a>
+            <a href="#studio-section" class="btn btn-secondary">Paint Your Own 4K Quote</a>
+          </div>
+        </div>
+
+        <!-- Live Device Preview Stage -->
+        <div class="stage-card">
+          <div class="stage-toolbar">
+            <div class="stage-active-info">
+              <span class="mono-label">ACTIVE CANVAS</span>
+              <strong id="stage-title">No Risk No Porsche</strong>
+              <span class="stage-res-tag" id="stage-res-tag">3840 × 2160 · 4K UHD</span>
+            </div>
+
+            <div class="segmented-control" role="tablist" aria-label="Device frame mode">
+              <button class="seg-btn active" data-stage-mode="macbook" type="button">MacBook Pro</button>
+              <button class="seg-btn" data-stage-mode="iphone" type="button">iPhone Lock Screen</button>
+              <button class="seg-btn" data-stage-mode="loupe" type="button">1:1 4K Macro Loupe</button>
+            </div>
+
+            <div class="stage-downloads" id="stage-downloads">
+              <a id="stage-dl-laptop" class="btn btn-sm btn-gold" href="/public/wallpapers/01_No_Risk_No_Porsche_Laptop_4K.jpg" download>
+                Download Laptop 4K
+              </a>
+              <a id="stage-dl-phone" class="btn btn-sm btn-ghost" href="/public/wallpapers/01_No_Risk_No_Porsche_Phone_4K.jpg" download>
+                Phone 4K
+              </a>
+            </div>
+          </div>
+
+          <div class="stage-viewport" id="stage-viewport">
+            <!-- Mode 1: MacBook Pro 16" Live Mockup -->
+            <div class="device-macbook" id="view-macbook">
+              <div class="macbook-screen">
+                <div class="macbook-notch"></div>
+                <div class="macos-menubar">
+                  <div class="macos-left">
+                    <span></span>
+                    <strong>Finder</strong>
+                    <span>File</span>
+                    <span>Edit</span>
+                    <span>View</span>
+                    <span>Window</span>
+                  </div>
+                  <div class="macos-right">
+                    <span>100%</span>
+                    <span>Wi-Fi</span>
+                    <span>Tue 21:44</span>
+                  </div>
+                </div>
+
+                <img id="macbook-img" src="/public/wallpapers/01_No_Risk_No_Porsche_Laptop_4K.jpg" alt="MacBook 4K wallpaper preview" />
+
+                <div class="macos-desktop-icons">
+                  <div class="desktop-icon">
+                    <div class="folder-glyph"></div>
+                    <span>Archive</span>
+                  </div>
+                  <div class="desktop-icon">
+                    <div class="folder-glyph"></div>
+                    <span>Studio 4K</span>
+                  </div>
+                </div>
+
+                <div class="macos-dock">
+                  <span class="dock-app c1"></span>
+                  <span class="dock-app c2"></span>
+                  <span class="dock-app c3"></span>
+                  <span class="dock-app c4"></span>
+                  <span class="dock-app c5"></span>
+                  <span class="dock-divider"></span>
+                  <span class="dock-app c6"></span>
+                </div>
+              </div>
+              <div class="macbook-base">
+                <div class="macbook-lip"></div>
+              </div>
+            </div>
+
+            <!-- Mode 2: iPhone 16 Pro Lock Screen Mockup -->
+            <div class="device-iphone hidden" id="view-iphone">
+              <div class="iphone-frame">
+                <div class="iphone-island"></div>
+                <img id="iphone-img" src="/public/wallpapers/01_No_Risk_No_Porsche_Phone_4K.jpg" alt="iPhone 4K lock screen preview" />
+                <div class="ios-lock-overlay">
+                  <div class="ios-top">
+                    <div class="ios-date">Tuesday, December 29</div>
+                    <div class="ios-clock">21:44</div>
+                  </div>
+                  <div class="ios-bottom">
+                    <div class="ios-circle-btn">🔦</div>
+                    <div class="ios-home-bar"></div>
+                    <div class="ios-circle-btn">📷</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mode 3: Raw 4K Canvas + 1:1 Macro Pixel Loupe -->
+            <div class="device-loupe hidden" id="view-loupe">
+              <div class="loupe-container" id="loupe-container">
+                <img id="loupe-img" src="/public/wallpapers/01_No_Risk_No_Porsche_Laptop_4K.jpg" alt="Full 4K raw canvas inspection" />
+                <div class="loupe-lens hidden" id="loupe-lens"></div>
+                <div class="loupe-hint">Move cursor across the painting to inspect 1:1 native 3840×2160 brushstrokes</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Strip Selector -->
+          <div class="stage-strip" id="stage-strip" aria-label="Quick select wallpaper"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated 4K Wallpaper Collection -->
+    <section class="section" id="collection-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label">CURATED VAULT · 14 MASTER FILES</span>
+            <h2>The 4K Impasto Collection</h2>
+          </div>
+          <div class="filter-bar">
+            <div class="filter-pills" id="category-filters">
+              <button class="pill active" data-cat="all" type="button">All Works</button>
+              <button class="pill" data-cat="quotes" type="button">Impasto Quotes</button>
+              <button class="pill" data-cat="riviera" type="button">Riviera &amp; Old Money</button>
+              <button class="pill" data-cat="mixed" type="button">Mixed-Media &amp; Pop</button>
+              <button class="pill" data-cat="city" type="button">Night City</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="wallpaper-grid" id="wallpaper-grid"></div>
+      </div>
+    </section>
+
+    <!-- Custom 4K Impasto Quote Maker -->
+    <section class="section studio-section" id="studio-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label">INTERACTIVE 4K PAINT ENGINE</span>
+            <h2>Custom 4K Impasto Quote Studio</h2>
+            <p class="section-sub">
+              Pick a genuine 4K palette-knife canvas, write any mantra, dial in exact letter scale and 3D paint relief, preview it on MacBook or iPhone, and export a full <strong>3840×2160</strong> or <strong>2160×3840</strong> 4K wallpaper right in your browser.
+            </p>
+          </div>
+        </div>
+
+        <div class="studio-layout">
+          <!-- Left: Controls -->
+          <div class="studio-controls">
+            <!-- Step 1: Device Aspect -->
+            <div class="control-group">
+              <div class="control-label-row">
+                <label class="control-label">1. Target Screen &amp; Native 4K Resolution</label>
+              </div>
+              <div class="segmented-control full-width" id="studio-aspect-toggle">
+                <button class="seg-btn active" data-aspect="laptop" type="button">Laptop 4K (3840 × 2160)</button>
+                <button class="seg-btn" data-aspect="phone" type="button">Phone 4K (2160 × 3840)</button>
+              </div>
+            </div>
+
+            <!-- Step 2: 4K Painted Canvas Substrate -->
+            <div class="control-group">
+              <label class="control-label">2. Sculpted 4K Canvas Surface</label>
+              <div class="canvas-swatches" id="canvas-swatches"></div>
+              <label class="checkbox-row" id="playing-card-toggle-wrap">
+                <input type="checkbox" id="toggle-ace-card" />
+                <span>Paint a raised cream <strong>Ace of Hearts card</strong> behind the quote</span>
+              </label>
+            </div>
+
+            <!-- Step 3: Quote Input + Viral Presets -->
+            <div class="control-group">
+              <div class="control-label-row">
+                <label class="control-label" for="quote-input">3. Painted Mantra</label>
+                <span class="mono-hint">One phrase per line</span>
+              </div>
+              <textarea id="quote-input" rows="3" spellcheck="false">No Risk
+No Porsche</textarea>
+              <div class="preset-chips" id="quote-presets"></div>
+            </div>
+
+            <!-- Step 4: Brush & Oil Pigment -->
+            <div class="control-group">
+              <label class="control-label">4. Bristle Brush Style</label>
+              <div class="brush-pills" id="brush-pills"></div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">5. Heavy-Body Oil Pigment</label>
+              <div class="pigment-row" id="pigment-row"></div>
+            </div>
+
+            <!-- Step 5: Proportions & Relief Sliders -->
+            <div class="control-group sliders-grid">
+              <div>
+                <div class="control-label-row">
+                  <label class="control-label" for="slider-scale">Text Size (Screen Width)</label>
+                  <span class="mono-val" id="val-scale">38%</span>
+                </div>
+                <input type="range" id="slider-scale" min="18" max="68" value="38" />
+              </div>
+
+              <div>
+                <div class="control-label-row">
+                  <label class="control-label" for="slider-y">Vertical Placement</label>
+                  <span class="mono-val" id="val-y">50%</span>
+                </div>
+                <input type="range" id="slider-y" min="25" max="76" value="50" />
+              </div>
+
+              <div>
+                <div class="control-label-row">
+                  <label class="control-label" for="slider-impasto">3D Paint Relief &amp; Bristle Ridges</label>
+                  <span class="mono-val" id="val-impasto">75%</span>
+                </div>
+                <input type="range" id="slider-impasto" min="20" max="100" value="75" />
+              </div>
+
+              <div>
+                <div class="control-label-row">
+                  <label class="control-label" for="slider-leading">Line Spacing</label>
+                  <span class="mono-val" id="val-leading">1.18×</span>
+                </div>
+                <input type="range" id="slider-leading" min="92" max="155" value="118" />
+              </div>
+            </div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="toggle-safe-guide" checked />
+              <span>Show OS Dock / Lock-Screen Clock safe-zone guide (auto-hidden on download)</span>
+            </label>
+
+            <!-- Export Buttons -->
+            <div class="studio-export-bar">
+              <button class="btn btn-gold btn-block" id="btn-export-jpg" type="button">
+                Download 4K Wallpaper (.JPG · Crisp Windows/iOS)
+              </button>
+              <div class="studio-secondary-btns">
+                <button class="btn btn-secondary" id="btn-export-png" type="button">
+                  Download Lossless 4K (.PNG)
+                </button>
+                <button class="btn btn-ghost" id="btn-send-stage" type="button">
+                  Preview on MacBook / iPhone ↑
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live 4K Canvas Preview -->
+          <div class="studio-preview-col">
+            <div class="studio-canvas-frame" id="studio-canvas-frame">
+              <canvas id="studio-canvas" width="3840" height="2160"></canvas>
+              <div class="safe-guide-overlay" id="safe-guide-overlay"></div>
+              <div class="studio-canvas-status">
+                <span class="status-dot"></span>
+                <span id="studio-status-text">LIVE 3840 × 2160 NATIVE 4K BUFFER</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ATELIER IMPASTO</strong>
+        <p>Tactile 4K palette-knife oil &amp; mixed-media digital canvases. Built for desktop monitors, MacBooks, and phone lock screens.</p>
+      </div>
+      <div class="footer-tip">
+        <span class="mono-label">WINDOWS 10/11 PRO TIP</span>
+        <p>Prefer the 4K <code>.JPG</code> downloads when using right-click → <em>Set as desktop background</em> so Windows does not re-compress large 10MB+ PNG files.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

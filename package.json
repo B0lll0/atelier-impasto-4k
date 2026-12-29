@@ -1,0 +1,10 @@
+{
+  "name": "atelier-impasto-4k",
+  "version": "1.0.0",
+  "private": true,
+  "description": "4K UHD Impasto Painted Wallpaper Vault & Custom 4K Quote Studio",
+  "scripts": {
+    "dev": "npx --yes serve . -l 4173",
+    "start": "npx --yes serve . -l 4173"
+  }
+}
